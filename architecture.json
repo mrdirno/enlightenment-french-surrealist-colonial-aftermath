@@ -1,0 +1,160 @@
+{
+  "book_id": "enlightenment-french-surrealist-colonial-aftermath",
+  "title": "The Convulsive Map",
+  "tagline": "A colonial ghost finds the only way out of Paris is through a jungle that remembers.",
+  "target_words": 70000,
+  "actual_words": 64778,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Haunting Logic of the Colonized Landscape",
+    "Surrealism as a Failed European Abstraction",
+    "The Archive of the Body vs. The Archive of the Mind",
+    "The Return of the Repressed as Literal Geography"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Salon of Dissecting Tables",
+      "words": 2700
+    },
+    {
+      "ch": 2,
+      "title": "The Carving in the Pocket",
+      "words": 2800
+    },
+    {
+      "ch": 3,
+      "title": "The Café of Sailed Ships",
+      "words": 2600
+    },
+    {
+      "ch": 4,
+      "title": "The First Palimpsest",
+      "words": 2500
+    },
+    {
+      "ch": 5,
+      "title": "André's Manifesto of Ghosts",
+      "words": 2900
+    },
+    {
+      "ch": 6,
+      "title": "The White Parrot's Name",
+      "words": 3100
+    },
+    {
+      "ch": 7,
+      "title": "River Goddess, Stone Bridge",
+      "words": 2700
+    },
+    {
+      "ch": 8,
+      "title": "The Company's Ledger of Silence",
+      "words": 3000
+    },
+    {
+      "ch": 9,
+      "title": "Kien's Black Eyes",
+      "words": 3200
+    },
+    {
+      "ch": 10,
+      "title": "The Red Latex",
+      "words": 3100
+    },
+    {
+      "ch": 11,
+      "title": "A Map of Where Things Actually Are",
+      "words": 2800
+    },
+    {
+      "ch": 12,
+      "title": "The Archive of Scars",
+      "words": 2600
+    },
+    {
+      "ch": 13,
+      "title": "The Sewing Machine Rusts",
+      "words": 2900
+    },
+    {
+      "ch": 14,
+      "title": "The Tiger's Loneliness",
+      "words": 3300
+    },
+    {
+      "ch": 15,
+      "title": "The Dissolving Métro",
+      "words": 2700
+    },
+    {
+      "ch": 16,
+      "title": "The Forest in the Attic",
+      "words": 3100
+    },
+    {
+      "ch": 17,
+      "title": "The Myth as Land Survey",
+      "words": 2800
+    },
+    {
+      "ch": 18,
+      "title": "The Feast of Forgotten Names",
+      "words": 3400
+    },
+    {
+      "ch": 19,
+      "title": "The Orchestra of Cicadas",
+      "words": 2600
+    },
+    {
+      "ch": 20,
+      "title": "The Principle of Consumption",
+      "words": 3000
+    },
+    {
+      "ch": 21,
+      "title": "The Return",
+      "words": 3500
+    },
+    {
+      "ch": 22,
+      "title": "The Logic That Eats",
+      "words": 3200
+    },
+    {
+      "ch": 23,
+      "title": "The Black Blood of the Métropole",
+      "words": 2900
+    },
+    {
+      "ch": 24,
+      "title": "The Urgent, Unbeautiful Fact",
+      "words": 3100
+    }
+  ],
+  "entry_points": {
+    "story": [
+      "Write a scene where a mundane Parisian object (a metro ticket, a café chair, a streetlamp) begins to transform, revealing the jungle or plantation beneath its surface.",
+      "Compose a 'collective unconscious' myth from the perspective of the rubber trees or the colonial land itself, treating the human characters as fleeting spirits.",
+      "Create a dialogue between Lucien and another returned colonial functionary, where their conversation is constantly interrupted by sensory hallucinations of their past postings.",
+      "Write the 'Company Letter' from the perspective of the indigenous clerk who was forced to type it, embedding a hidden, subversive message in the formatting or word choice."
+    ],
+    "technical": [
+      "Build a 'palimpsest generator' that layers and blends text describing a Parisian scene with text describing an Indochinese scene, allowing user-controlled 'bleed-through'.",
+      "Create an interactive map of Lucien's Paris where clicking on locations triggers fragmented audio/visual memories (cicada sounds, heat haze, specific smells) overlaid on the modern cityscape."
+    ]
+  },
+  "origin": {
+    "methodology": "Council-Prism Generation",
+    "sasi_score": 8,
+    "council": [
+      "Frantz Fanon",
+      "André Breton",
+      "Marguerite Duras",
+      "Ursula K. Le Guin"
+    ]
+  },
+  "cover_prompt": "A spectral colonial officer in a tattered 18th-century uniform, his form dissolving into tangled roots and archival paper, claws his way through a Parisian cobblestone street that ruptures into a dense, breathing tropical jungle, [Detailed Scene & Context: The scene is a surreal collision; ornate Haussmann-era balconies are overgrown with luminous vines and giant philodendron leaves, while the jungle floor is littered with broken marble statues and ink-stained colonial maps that bleed into the soil], [Artistic Style & Medium: in the atmospheric, dreamlike, and meticulously detailed style of Remedios Varo, blended with the eerie, symbolic realism of Leonora Carrington, rendered in oil painting with delicate glazes and precise, surrealist detail], [Composition & Camera: book cover framing, a centered and claustrophobic composition where the jungle and city are inextricably fused, viewed from a low, dramatic angle as if looking up from the map-strewn ground], [Lighting & Color Palette: dramatic chiaroscuro lighting with a single, ghostly light source cutting through the foliage, casting long, grasping shadows; a palette of deep emerald greens, decaying golds, bruised purples, and the pale, sickly white of the specter and marble], [Quality & Technical Enforcers: masterpiece, best quality, ultra detailed, intricate details, professional composition, sharp focus, 8k resolution, flux dev]."
+}
